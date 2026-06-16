@@ -41,4 +41,4 @@ jobs:
           publish_dir: ./public
           enable_jekyll: false
           force_orphan: true
-          cname: blog.afauria.xyz
+          cname: blog.afauria.top
