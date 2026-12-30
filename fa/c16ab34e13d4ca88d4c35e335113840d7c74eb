@@ -1,0 +1,30 @@
+source/_posts/note/2026-12-30-Apple常见问题.md
+  4c0975cfc5b9e598 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.9.9",
+  "base_commit_sha": "fac16ab34e13d4ca88d4c35e335113840d7c74eb",
+  "prompts": {
+    "4c0975cfc5b9e598": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c556-73f2-7623-815a-c690f9bbaa11",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": null,
+      "messages": [],
+      "total_additions": 1,
+      "total_deletions": 3,
+      "accepted_lines": 1,
+      "overriden_lines": 0,
+      "token_usage": {
+        "input_tokens": 377729,
+        "output_tokens": 39774,
+        "cache_read_tokens": 6028032,
+        "cache_creation_tokens": null,
+        "total_cost": null
+      }
+    }
+  }
+}
