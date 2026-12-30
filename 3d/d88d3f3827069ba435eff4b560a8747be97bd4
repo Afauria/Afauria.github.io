@@ -1,0 +1,29 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.9.9",
+  "base_commit_sha": "3dd88d3f3827069ba435eff4b560a8747be97bd4",
+  "prompts": {
+    "5bcf6a9ff979fcd0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c556-6ae9-7b53-8a7f-ec34101a6197",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "zhangweiyue <zhangweiyue@cvte.com>",
+      "messages": [],
+      "total_additions": 76,
+      "total_deletions": 0,
+      "accepted_lines": 0,
+      "overriden_lines": 0,
+      "messages_url": "https://gitai.cvte.com/cas/4bf325a4c588d510e8d9d25f254f1f3f9bf4257e6e7dc8f5f94e3fcc7ece8204",
+      "token_usage": {
+        "input_tokens": 782055,
+        "output_tokens": 200541,
+        "cache_read_tokens": 31951872,
+        "cache_creation_tokens": null,
+        "total_cost": null
+      }
+    }
+  }
+}
